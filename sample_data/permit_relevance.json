@@ -1,0 +1,42 @@
+{
+  "labels": [
+    {
+      "query": "kerb",
+      "district": "north",
+      "doc": "A",
+      "grade": 3
+    },
+    {
+      "query": "kerb",
+      "district": "north",
+      "doc": "B",
+      "grade": 1
+    },
+    {
+      "query": "lane",
+      "district": "waterfront",
+      "doc": "C",
+      "grade": 3
+    }
+  ],
+  "rankings": [
+    {
+      "query": "kerb",
+      "docs": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "query": "lane",
+      "docs": [
+        "C",
+        "X"
+      ]
+    }
+  ],
+  "depth": 2,
+  "floor": 0.8,
+  "min_queries": 1,
+  "version": "permits-2026.11"
+}
